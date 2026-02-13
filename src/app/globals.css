@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0b0f14;
+  --foreground: #f8fafc;
+  --surface: #111827;
+  --surface-2: #0f172a;
+  --accent-protein: #6ee7b7;
+  --accent-carbs: #60a5fa;
+  --accent-fat: #fb923c;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --font-sans: var(--font-space-grotesk);
+  --font-mono: var(--font-plex-mono);
+}
+
+body {
+  background: radial-gradient(circle at top, rgba(34, 211, 238, 0.15), transparent 45%),
+    radial-gradient(circle at 20% 30%, rgba(110, 231, 183, 0.1), transparent 40%),
+    var(--background);
+  color: var(--foreground);
+  font-family: var(--font-space-grotesk), system-ui, sans-serif;
+}
+
+.bg-app {
+  background: radial-gradient(circle at 20% 10%, rgba(34, 211, 238, 0.12), transparent 40%),
+    radial-gradient(circle at 80% 20%, rgba(110, 231, 183, 0.1), transparent 35%),
+    var(--background);
+}
+
+.shadow-soft {
+  box-shadow: 0 16px 60px rgba(0, 0, 0, 0.35);
+}
